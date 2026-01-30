@@ -1,0 +1,20 @@
+# Dossier de sortie PDF
+output/
+
+# Fichiers de log
+*.log
+
+# Fichiers temporaires LaTeX
+*.aux
+*.toc
+*.out
+
+# Cache Python
+__pycache__/
+
+# Environnement virtuel
+venv/
+
+# Clés et variables d'environnement
+.env
+

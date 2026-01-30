@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Générateur de Rapport de Stage</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📄 Générateur de Rapport de Stage</h1>
+            <p class="subtitle">Créez votre rapport de stage en LaTeX automatiquement</p>
+        </header>
+
+        <main>
+            <div class="form-section">
+                <h2>Informations du Stage</h2>
+                
+                <div class="form-group">
+                    <label for="nom">Nom complet :</label>
+                    <input type="text" id="nom" placeholder="Ex: Mohamed Alami">
+                </div>
+
+                <div class="form-group">
+                    <label for="entreprise">Nom de l'entreprise :</label>
+                    <input type="text" id="entreprise" placeholder="Ex: ABC Technologies">
+                </div>
+
+                <div class="form-group">
+                    <label for="poste">Poste/Titre du stage :</label>
+                    <input type="text" id="poste" placeholder="Ex: Stagiaire Développeur Web">
+                </div>
+
+                <div class="form-group">
+                    <label for="duree">Durée du stage :</label>
+                    <input type="text" id="duree" placeholder="Ex: Du 01/07/2024 au 31/08/2024">
+                </div>
+
+                <div class="form-group">
+                    <label for="encadrant">Nom de l'encadrant :</label>
+                    <input type="text" id="encadrant" placeholder="Ex: Dr. Hassan Benjelloun">
+                </div>
+
+                <div class="form-group">
+                    <label for="description">Description du stage (missions, objectifs, contexte) :</label>
+                    <textarea id="description" rows="6" placeholder="Décrivez vos missions principales, les objectifs du stage, le contexte de l'entreprise, les technologies utilisées, etc."></textarea>
+                </div>
+
+                <button id="generateBtn" class="btn-generate">
+                    <span id="btnText">🚀 Générer le Rapport</span>
+                    <span id="btnLoader" class="loader" style="display: none;"></span>
+                </button>
+            </div>
+
+            <div id="resultsSection" class="results-section" style="display: none;">
+                <h2>✅ Résultats</h2>
+                
+                <div class="result-box">
+                    <h3>📥 PDF Généré</h3>
+                    <div id="pdfDownload"></div>
+                </div>
+
+                <div class="result-box">
+                    <h3>📝 Code LaTeX</h3>
+                    <button id="copyBtn" class="btn-copy">📋 Copier le code</button>
+                    <pre id="latexCode"></pre>
+                </div>
+
+                <div id="errorMessage" class="error-message" style="display: none;"></div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Projet pédagogique - Générateur de rapports de stage avec IA</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
